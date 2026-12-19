@@ -3,7 +3,7 @@
 
 package:
   name: r-inlabru
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 488deb69484a668a38325f3dd9c608d466e280f5479f641c3e387d440b68da13
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
